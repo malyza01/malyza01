@@ -6,4 +6,6 @@ Je développe des applis de gestion.
 
 **Akewa Cosmétiques** est une boutique en ligne de soins naturels faits main, vendus en France et à Libreville. J'ai aussi fait l'outil de l'atelier qui les fabrique, pour suivre les recettes et les lots.
 
-Le code de ces projets est privé.
+Le code de ces projets est privé. Je peux en faire une démo sur demande.
+
+**[LG webOS Home Screen](https://github.com/malyza01/lg-webos-home-screen)** est l'écran d'accueil que j'ai fait pour ma TV LG : l'heure sur les toits d'une ville, sous le vrai ciel et la météo en direct. Son code est public.
