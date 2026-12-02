@@ -1,11 +1,41 @@
-Je développe des applis de gestion.
+# Stéphane Mabiala
 
-**App Dispatch** gère depuis juillet 2026 l'entrepôt d'une plateforme logistique agroalimentaire en Île-de-France. Une API NestJS, un outil web et une appli Flutter pour scanner les produits.
+**Je construis les outils des équipes de terrain, et je les fais tourner en production.**
 
-**GMAO** est le logiciel de maintenance d'un parc de bennes preneuses, dans un port du Gabon. Il suit l'entretien et les pannes, et tient le stock de pièces. Les techniciens ont leur appli de terrain.
+Avant le code, j'ai passé plus de trois ans en maintenance industrielle : L'Oréal, Safran Nacelle, Actemium. J'y ai appris ce que coûte une machine à l'arrêt. Aujourd'hui, chez Kumo, je conçois, je code et j'exploite les applications de la logistique : un WMS web, l'appli mobile des préparateurs et leur infrastructure cloud. En alternance, Mastère CESI (2025-2027).
 
-**Akewa Cosmétiques** est une boutique en ligne de soins naturels faits main, vendus en France et à Libreville. J'ai aussi fait l'outil de l'atelier qui les fabrique, pour suivre les recettes et les lots.
+## Ce que j'ai livré chez Kumo
 
-Le code de ces projets est privé. Je peux en faire une démo sur demande.
+**WMS Dispatch** : le pilotage quotidien de la préparation et de la livraison de plusieurs centaines de magasins.
+- API NestJS et PostgreSQL, synchronisée avec BigQuery : commandes, articles, clients, tournées.
+- Board d'affectation des préparateurs par tournée, substitutions de produits annoncées sur Slack, tableaux de bord : taux de service, retours livreurs, écarts à la réception.
+- Plus de 3 800 tests automatisés, et une CI qui vérifie chaque pull request.
 
-**[LG webOS Home Screen](https://github.com/malyza01/lg-webos-home-screen)** est l'écran d'accueil que j'ai fait pour ma TV LG : l'heure sur les toits d'une ville, sous le vrai ciel et la météo en direct. Son code est public.
+**KumoLog** : l'appli Android des préparateurs, en Flutter.
+- Scan, picking guidé dans l'ordre de l'entrepôt, réception.
+- Hors ligne : chaque geste part dans une file locale et repart seul au retour du réseau.
+- En production depuis juillet 2026. Je publie les mises à jour moi-même.
+
+**Migration vers Google Cloud et Supabase** (novembre 2026) : j'ai sorti le WMS d'un serveur Windows.
+- VM Linux durcie, HTTPS, secrets dans Secret Manager, SSH par le tunnel IAP seulement.
+- Chaque version est construite à part puis activée d'un coup : 6 secondes de coupure, retour arrière en une commande.
+- Sauvegardes deux fois par jour vers Cloud Storage, contrôlées automatiquement, alertes sur Slack.
+- Répétition complète et plan de retour écrits avant la bascule. Bascule faite un dimanche matin, sans perte de données, base restaurée en moins de 2 minutes.
+- Juste après : une requête de 2,4 s qui tournait 12 fois par heure, repérée dans les statistiques de PostgreSQL. Elle ne tourne plus qu'une fois par heure.
+
+## Mes autres projets
+
+- **GMAO** : la maintenance d'un parc de bennes preneuses dans un port du Gabon. Préventif, pannes, stock de pièces, et une appli de terrain pour les techniciens.
+- **Akewa Cosmétiques** : la boutique en ligne d'une marque de soins naturels, vendus en France et à Libreville. Next.js et Supabase, paiement par carte, PayPal et Mobile Money.
+- **GPAO des kiosques** : le prototype d'une API et d'une appli tablette pour planifier la production d'un réseau de kiosques.
+- **[LG webOS Home Screen](https://github.com/malyza01/lg-webos-home-screen)** : l'écran d'accueil de ma TV LG, l'heure sur les toits d'une ville sous le vrai ciel. Code public.
+
+Le code des projets professionnels est privé : je le montre en démo sur demande.
+
+## Mes outils
+
+TypeScript, NestJS, Node.js · PostgreSQL, Supabase, BigQuery · Flutter, Dart · Next.js, React · Google Cloud, Linux, systemd · Git, GitHub Actions · Slack API · automatisme industriel (TIA Portal), GMAO
+
+## Me joindre
+
+[LinkedIn](https://www.linkedin.com/in/st%C3%A9phane-mabiala-6964651aa/)
