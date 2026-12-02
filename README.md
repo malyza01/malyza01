@@ -36,6 +36,8 @@ Le code des projets professionnels est privé : je le montre en démo sur demand
 
 TypeScript, NestJS, Node.js · PostgreSQL, Supabase, BigQuery · Flutter, Dart · Next.js, React · Google Cloud, Linux, systemd · Git, GitHub Actions · Slack API · automatisme industriel (TIA Portal), GMAO
 
+Je travaille au quotidien avec des assistants de code et des agents d'IA (Claude Code, ChatGPT, Codex). Je les pilote pour concevoir, coder, tester et documenter plus vite, et je relis et valide chaque changement avant la mise en production.
+
 ## Me joindre
 
 [LinkedIn](https://www.linkedin.com/in/st%C3%A9phane-mabiala-6964651aa/)
