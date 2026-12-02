@@ -23,7 +23,7 @@ Avant le code, j'ai passé plus de trois ans en maintenance industrielle : L'Or�
 - Répétition complète et plan de retour écrits avant la bascule. Bascule faite un dimanche matin, sans perte de données, base restaurée en moins de 2 minutes.
 - Juste après : une requête de 2,4 s qui tournait 12 fois par heure, repérée dans les statistiques de PostgreSQL. Elle ne tourne plus qu'une fois par heure.
 
-## Mes autres projets
+## Mes autres projets en cours
 
 - **GMAO** : la maintenance d'un parc de bennes preneuses dans un port du Gabon. Préventif, pannes, stock de pièces, et une appli de terrain pour les techniciens.
 - **Akewa Cosmétiques** : la boutique en ligne d'une marque de soins naturels, vendus en France et à Libreville. Next.js et Supabase, paiement par carte, PayPal et Mobile Money.
