@@ -26,7 +26,7 @@ Avant le code, j'ai passé plus de trois ans en maintenance industrielle : L'Or�
 ## Mes autres projets en cours
 
 - **GMAO** : la maintenance d'un parc de bennes preneuses dans un port du Gabon. Préventif, pannes, stock de pièces, et une appli de terrain pour les techniciens.
-- **Akewa Cosmétiques** : la boutique en ligne d'une marque de soins naturels, vendus en France et à Libreville. Next.js et Supabase, paiement par carte, PayPal et Mobile Money.
+- **Akewa Cosmétiques** : la boutique en ligne d'une marque de soins naturels, vendus en France et à Libreville. Next.js et Cloudflare, paiement par carte, PayPal et Mobile Money.
 - **GPAO des kiosques** : le prototype d'une API et d'une appli tablette pour planifier la production d'un réseau de kiosques.
 - **[LG webOS Home Screen](https://github.com/malyza01/lg-webos-home-screen)** : l'écran d'accueil de ma TV LG, l'heure sur les toits d'une ville sous le vrai ciel. Code public.
 
@@ -40,4 +40,4 @@ Je travaille au quotidien avec des assistants de code et des agents d'IA (Claude
 
 ## Me joindre
 
-[LinkedIn](https://www.linkedin.com/in/st%C3%A9phane-mabiala-6964651aa/)
+[Mon site](https://stephane-mabiala.pages.dev) · [LinkedIn](https://www.linkedin.com/in/st%C3%A9phane-mabiala-6964651aa/)
